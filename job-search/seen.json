@@ -1,117 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "Onos Health",
-      "announcement": "Series A $17M (Costanoa Ventures led; Flare Capital Partners, CVS Health Ventures) — AI clinical intelligence platform for health plans, surfaces behavioral-health care gaps/quality-improvement from claims and clinical notes; Aetna is a customer; no MD on founding team",
-      "url": "https://www.prnewswire.com/news-releases/onos-health-raises-17-million-series-a-to-accelerate-adoption-of-its-behavioral-health-ai-platform-for-health-plans-302860046.html",
-      "date_found": "2026-08-28",
-      "type": "funding_alert",
-      "priority": "LOW",
-      "notes": "Downgraded from mechanical HIGH (Series A, no MD) — behavioral/mental health domain de-prioritized for EM background, and product is payer-side analytics rather than direct clinical care"
-    },
-    {
-      "company": "Transcarent",
-      "announcement": "Medical Director, Population Health and Clinical Oversight — remote, physician leadership role (7+ yrs clinical practice) for population-health strategy/high-cost-claimant oversight/clinical decision support, no direct patient care",
-      "url": "https://startup.jobs/medical-director-population-health-and-clinical-oversight-transcarent-7999971",
-      "date_found": "2026-08-30",
-      "type": "job_listing",
-      "score": 7
-    },
-    {
-      "company": "Metriport",
-      "announcement": "$26M raise (round stage not labeled; ~$28.4M cumulative) — TJ Parker/Matrix led, ARTIS + Y Combinator participating — open-source healthcare data infrastructure aggregating medical records at point of care, building AI/agentic features; no MD on founding team",
-      "url": "https://www.prnewswire.com/news-releases/metriport-raises-26-million-to-give-clinicians-insight-into-any-patient-question-at-the-point-of-care-302862056.html",
-      "date_found": "2026-08-30",
-      "type": "funding_alert",
-      "priority": "HIGH"
-    },
-    {
-      "company": "Arintra",
-      "announcement": "Series B $25M (Define Ventures led) — agentic AI for autonomous medical coding/revenue assurance across the revenue cycle; no MD on founding team",
-      "url": "https://www.fiercehealthcare.com/finance/arintra-banks-25m-series-b-funding-round-ai-driven-revenue-assurance-platform",
-      "date_found": "2026-08-30",
-      "type": "funding_alert",
-      "priority": "LOW",
-      "notes": "Excluded — medical coding/RCM/revenue-assurance product, same treatment as Amperos Health/Candid Health"
-    },
-    {
-      "company": "Faro AI",
-      "announcement": "Series B $37.3M (Merck GHI Fund + S32 co-led) — agentic AI infrastructure for pharma clinical-trial design/operations; possible physician co-founder (Ross A. Jaffe, unverified) but serves pharma sponsors",
-      "url": "https://www.finsmes.com/2026/08/faro-ai-raises-37-3m-in-series-b-funding.html",
-      "date_found": "2026-08-30",
-      "type": "funding_alert",
-      "priority": "LOW",
-      "notes": "Excluded — serves pharma clinical-trial operations/drug development sponsors, same treatment as QuantHealth"
-    },
-    {
-      "company": "Hike Medical",
-      "announcement": "Seed + Series A $22.5M (Saga Ventures led) — orthotics/prosthetics/DME supply-chain and referral-to-delivery logistics platform; no MD on founding team",
-      "url": "https://www.axios.com/pro/health-tech-deals/2026/08/24/hike-medical-series-a-raise",
-      "date_found": "2026-08-30",
-      "type": "funding_alert",
-      "priority": "LOW",
-      "notes": "Excluded — supply-chain/logistics marketplace, not clearly an AI-driven clinical-care product, same treatment as Nitra"
-    },
-    {
-      "company": "Avo",
-      "announcement": "Medical Director, AI Safety & Clinical Solutions — MD/DO/NP/PA license required, EHR-embedded clinical AI (Epic/athenahealth) for charting/diagnosis/decision support; AI-safety validation + customer-facing sales role, no ongoing patient care; $10M Series A (Noro-Moseley Partners, Apr 2026); $150K-$200K listed, below/at Josh's $200K floor",
-      "url": "https://job-boards.greenhouse.io/avomdincdbaavo/jobs/4245557009",
-      "date_found": "2026-08-31",
-      "type": "job_listing",
-      "score": 6
-    },
-    {
-      "company": "Norbert Health",
-      "announcement": "Series A $14M (William A. Marino/Cardinal Group; total raised $19M) — physical-AI robotic nursing assistants for skilled nursing facilities (contactless vitals, rounding, patient requests, EHR logging); CMO Dr. Xin He (MD) already in clinical leadership",
-      "url": "https://www.prnewswire.com/news-releases/norbert-health-raises-14-million-series-a-to-power-autonomous-robotic-nursing-assistants-302865486.html",
-      "date_found": "2026-09-03",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
-      "company": "Thyme Care",
-      "announcement": "Series E $125M+ (Morgan Health led; >$2B valuation) — value-based oncology care navigation, launched new \"Thyme Companies\" parent entity; CEO Dr. Brad Diephuis (MD) and President/CMO Dr. Bobby Green (MD) already in clinical leadership",
-      "url": "https://www.prnewswire.com/news-releases/thyme-care-closes-125-million-series-e-establishes-thyme-companies-to-broaden-its-impact-across-the-oncology-ecosystem-302867835.html",
-      "date_found": "2026-09-03",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
-      "company": "Elucid",
-      "announcement": "Series D $55M (undisclosed medtech strategic led; ~$185M total) — AI cardiovascular imaging diagnostics (Plaque-IQ CT plaque visualization, BioIntegrated FFR-CT); CMO Dr. Todd C. Villines already in place",
-      "url": "https://hitconsultant.net/2026/09/02/elucid-raises-55m-series-d-ai-plaque-iq-biointegrated-ffr-ct-cardiovascular-diagnostics/",
-      "date_found": "2026-09-03",
-      "type": "funding_alert",
-      "priority": "LOW",
-      "notes": "Excluded from digest — cardiac-imaging-read domain, same treatment as Vista AI/Qureight; needs a cardiologist/radiologist reader, not an EM physician"
-    },
-    {
-      "company": "N-Power Medicine",
-      "announcement": "Series B $32M (Labcorp Venture Fund led) — external control-arm infrastructure for oncology clinical trials serving pharma sponsors; CEO Dr. Mark Lee (MD/PhD)",
-      "url": "https://hitconsultant.net/2026/09/01/n-power-medicine-raises-32m-series-b/",
-      "date_found": "2026-09-03",
-      "type": "funding_alert",
-      "priority": "EXCLUDED",
-      "notes": "Excluded — pharma/biotech clinical-trial infrastructure serving drug-development sponsors, same treatment as QuantHealth/Faro AI"
-    },
-    {
-      "company": "iPremom",
-      "announcement": "Seed ~$16M (Amadeus Capital Partners led) — EU-based first-trimester molecular diagnostic (cell-free RNA) predicting pregnancy complications",
-      "url": "https://www.eu-startups.com/2026/09/adressing-complicated-pregnancies-ipremom-raises-e15-million-to-advance-early-detection/",
-      "date_found": "2026-09-03",
-      "type": "funding_alert",
-      "priority": "LOW",
-      "notes": "Excluded — EU-focused (not US per geography preference), lab diagnostic rather than AI software, OB domain not an EM differentiator"
-    },
-    {
-      "company": "Flagler Health",
-      "announcement": "Head of Clinical Operations — explicitly recruits/manages a ~50-clinician distributed team",
-      "url": "N/A — LinkedIn/company careers posting, exact URL not captured",
-      "date_found": "2026-09-03",
-      "type": "job_listing",
-      "notes": "Excluded — clinical-staff-supervision hard exclude; Flagler remains a HIGH-priority funding lead (2026-08-11) for future clinical-strategy/product postings, logging to stop this specific role from resurfacing"
-    },
-    {
       "company": "PatientIQ",
       "announcement": "Series C $30M (Hughes & Company; ~$56M total) — EHR-integrated patient-reported-outcomes (PRO) intelligence platform used by 870+ health systems/practices, 17M+ patients, building real-world-evidence layer for medtech/life-sciences customers; Founder/CEO Matthew Gitelis is an MD (Rush Medical College)",
       "url": "https://www.prnewswire.com/news-releases/patientiq-raises-30-million-series-c-to-power-the-next-generation-of-patient-reported-outcomes-intelligence-302868502.html",
@@ -680,6 +569,24 @@
       "date_found": "2026-11-24",
       "type": "job_listing",
       "score": null
+    },
+    {
+      "company": "Roger Healthcare",
+      "announcement": "Series A $30M (M13 led; SignalFire, DHVP, Underdog Labs, Berkeley SkyDeck) — AI documentation/OASIS for home health agencies; no MD on founding team",
+      "url": "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/",
+      "date_found": "2026-12-03",
+      "type": "funding_alert",
+      "priority": "MEDIUM-HIGH",
+      "notes": "Downgraded from HIGH — documentation workflow product rather than point-of-care decision support"
+    },
+    {
+      "company": "Legion Health",
+      "announcement": "Series A $17M (Nava Ventures led; >$23M total) — AI-native telepsychiatry practice",
+      "url": "https://finsmes.com/2026/12/legion-health-raises-17m-in-series-a-funding.html",
+      "date_found": "2026-12-03",
+      "type": "funding_alert",
+      "priority": "LOW",
+      "notes": "Skipped — mental health domain de-prioritized"
     }
   ]
 }
