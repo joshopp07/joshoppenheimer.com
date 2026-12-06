@@ -1,54 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "PatientIQ",
-      "announcement": "Series C $30M (Hughes & Company; ~$56M total) — EHR-integrated patient-reported-outcomes (PRO) intelligence platform used by 870+ health systems/practices, 17M+ patients, building real-world-evidence layer for medtech/life-sciences customers; Founder/CEO Matthew Gitelis is an MD (Rush Medical College)",
-      "url": "https://www.prnewswire.com/news-releases/patientiq-raises-30-million-series-c-to-power-the-next-generation-of-patient-reported-outcomes-intelligence-302868502.html",
-      "date_found": "2026-09-04",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
-      "company": "Layer Health",
-      "announcement": "Head of Product (Boston/NYC, $260K-$300K) — LLM-based clinical-record synthesis platform; MD is a plus but not a stated requirement/differentiator for this specific req (separate MD-required Physician Informatician role exists)",
-      "url": "https://job-boards.greenhouse.io/layerhealth/jobs/4548708008",
-      "date_found": "2026-09-04",
-      "type": "job_listing",
-      "notes": "Excluded — no stated MD requirement/differentiator for this specific role"
-    },
-    {
-      "company": "Transcarent",
-      "announcement": "VP, Group Sales (West) — remote, $240K-$260K, employer/payer sales leadership for WayFinding platform",
-      "url": "https://job-boards.greenhouse.io/transcarent/jobs/5690595004",
-      "date_found": "2026-09-04",
-      "type": "job_listing",
-      "notes": "Excluded — pure commercial sales role, no MD/clinical requirement or differentiator stated"
-    },
-    {
-      "company": "Impiricus",
-      "announcement": "VP, Product (DocUpdate) — remote, $163K-$266.9K, physician-engagement/health-app tools for life-sciences companies",
-      "url": "https://builtin.com/job/general-manager-product-docupdate/7068825",
-      "date_found": "2026-09-04",
-      "type": "job_listing",
-      "notes": "Excluded — pharma-marketing-tech adjacent rather than direct clinical care; no MD requirement stated"
-    },
-    {
-      "company": "Found Health",
-      "announcement": "Medical Director — weight-management virtual care platform, 250,000+ patients; leads clinical innovation/strategy with CMO",
-      "url": "https://fractionalfinders.com/jobs/found",
-      "date_found": "2026-09-04",
-      "type": "job_listing",
-      "notes": "Excluded — ambiguous on whether role includes direct oversight of practicing providers (common at virtual-care 'Medical Director' titles); too uncertain to include with confidence, comp not listed"
-    },
-    {
-      "company": "Cohere Health",
-      "announcement": "Strategic Medical Director, PM&R / Post-Acute Care & DME",
-      "url": "https://job-boards.greenhouse.io/coherehealth/jobs/7758603003",
-      "date_found": "2026-09-04",
-      "type": "job_listing",
-      "notes": "Excluded — core product is prior-authorization automation (de-prioritized per product_mission_preference), plus PM&R specialty mismatch vs. EM background"
-    },
-    {
       "company": "K Health",
       "announcement": "Medical Director, Health System Partnerships — remote/NYC, $265K-$285K",
       "url": "https://builtin.com/job/medical-director-health-system-partnerships/3317866",
@@ -587,6 +539,54 @@
       "type": "funding_alert",
       "priority": "LOW",
       "notes": "Skipped — mental health domain de-prioritized"
+    },
+    {
+      "company": "Abridge",
+      "title": "Clinical Success Director — US remote, $143.65K-$216.58K + bonus/equity, MD/DO/PA/NP, up to 20% travel",
+      "url": "https://jobs.ashbyhq.com/Abridge/6c14cd34-be7b-4f3a-97ba-f58a8c5f41c3",
+      "date_found": "2026-12-06",
+      "type": "job_listing",
+      "notes": "Surfaced 5/10"
+    },
+    {
+      "company": "Pearl Health",
+      "title": "Senior Medical Director, Clinical Performance — remote/NYC/Boston, salary not listed, MD/DO required, leads physician/APP Directors advising ACO clients",
+      "url": "https://jobs.ashbyhq.com/pearlhealth/f5477a3a-faec-4af1-8c60-a38102363724",
+      "date_found": "2026-12-06",
+      "type": "job_listing",
+      "notes": "Near miss — posted Nov 24 (outside 7-day window); requires Medicare VBC/claims experience; ~5/10"
+    },
+    {
+      "company": "Pearl Health",
+      "title": "Director, Clinical Performance — remote",
+      "url": "https://jobs.ashbyhq.com/pearlhealth/2ead26c9-a7ed-43e8-9e69-24913b7bf664",
+      "date_found": "2026-12-06",
+      "type": "job_listing",
+      "notes": "Excluded — outside window; junior version of Sr. Medical Director role"
+    },
+    {
+      "company": "Pearl Health",
+      "title": "VP, Enterprise Partnerships - FL, NC, TX",
+      "url": "https://jobs.ashbyhq.com/pearlhealth/e2642062-f582-47f0-a356-f5f29e8b02dc",
+      "date_found": "2026-12-06",
+      "type": "job_listing",
+      "notes": "Excluded — no MD requirement; requires regional provider network"
+    },
+    {
+      "company": "Counterpart Health",
+      "title": "Regional Medical Director - New Jersey — $253.8K-$330K, NJ residency, up to 80% travel",
+      "url": "https://job-boards.greenhouse.io/counterparthealth/jobs/8414813",
+      "date_found": "2026-12-06",
+      "type": "job_listing",
+      "notes": "Excluded — NJ-based, 80% travel with salary < $400K"
+    },
+    {
+      "company": "Blackbird Health",
+      "announcement": "Series B $32M (Questa Capital led; New Markets Venture Partners, Frist Cressey, Define; ~$55M total) — hybrid pediatric/youth mental health provider; skipped, mental-health care provider, not health-AI product",
+      "url": "https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services",
+      "date_found": "2026-12-06",
+      "type": "funding_alert",
+      "priority": "LOW"
     }
   ]
 }
