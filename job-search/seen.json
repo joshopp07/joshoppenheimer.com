@@ -587,6 +587,14 @@
       "date_found": "2026-12-06",
       "type": "funding_alert",
       "priority": "LOW"
+    },
+    {
+      "company": "Lumeris",
+      "announcement": "Medical Director, Clinical AI, Product Development and Validation — US remote, $203K-$295.25K, MD/DO required, posted 2026-11-18 (near miss, outside window)",
+      "url": "https://himalayas.app/companies/lumeris/jobs/medical-director-clinical-ai-product-development-and-validation",
+      "date_found": "2026-12-08",
+      "type": "job_listing",
+      "notes": "Surfaced as a near miss, scored 6/10. Clinical AI product and validation work on the Tom primary-care agent (Tom Health spinout). IC level. Application deadline 2027-01-20."
     }
   ]
 }
