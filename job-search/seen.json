@@ -595,6 +595,22 @@
       "date_found": "2026-12-08",
       "type": "job_listing",
       "notes": "Surfaced as a near miss, scored 6/10. Clinical AI product and validation work on the Tom primary-care agent (Tom Health spinout). IC level. Application deadline 2027-01-20."
+    },
+    {
+      "company": "Fractionus client (unnamed consumer health co)",
+      "announcement": "Fractional Chief Medical Officer, Health Tech — US remote, $2,200-$2,800/day, 2-3 days/wk, DTC preventive/longevity + AI health coach",
+      "url": "https://fractionus.com/jobs/fractional-chief-medical-officer-health-tech-fractionus",
+      "date_found": "2026-12-09",
+      "type": "job_listing",
+      "notes": "Surfaced 5/10 — consumer longevity domain, prefers IM/FM/preventive"
+    },
+    {
+      "company": "Opmed",
+      "announcement": "Series B $30M (Viola Growth; $45M total) — AI hospital scheduling/capacity ops",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/08/opmed-30m-series-b-hospital-operations",
+      "date_found": "2026-12-09",
+      "type": "funding_alert",
+      "notes": "Skipped — operational, off-mission"
     }
   ]
 }
