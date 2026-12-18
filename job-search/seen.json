@@ -1,33 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "Evvy",
-      "announcement": "Series B $40M (Catalio Capital Management led; new investors US Fertility Innovation Fund, Rethink Impact, Muse Capital, Alumni Ventures; existing LabCorp Venture Fund, General Catalyst, Left Lane Capital) — AI-powered women's-health diagnostics (at-home vaginal microbiome/mNGS testing, clinician-reviewed results), expanding into fertility research on 100K+-patient dataset; no MD in C-suite (Chief Medical Advisor Dr. Kate McLean, OB/GYN, is advisory not executive)",
-      "url": "https://fortune.com/2026/09/15/evvy-series-b-womens-health-vaginal-microbiome-research/",
-      "date_found": "2026-09-16",
-      "type": "funding_alert",
-      "priority": "MEDIUM",
-      "notes": "Downgraded from mechanical HIGH (Series B, no MD) — OB/GYN-adjacent women's-health/fertility domain is a weaker fit for EM/general-medicine background, same treatment as iPremom"
-    },
-    {
-      "company": "Tandem Health",
-      "announcement": "Series B $100M (Scaleup Europe Fund/EQT led; ~$160M total) — AI-native \"Clinic Operating System\" for European care providers (Sweden-founded, 10,000+ orgs across 14 countries incl. NHS, Ramsay Santé, Humanitas): pre-visit summaries, ambient documentation/coding, clinical decision support; no confirmed MD in named C-suite",
-      "url": "https://tandemhealth.ai/resources/news/tandem-health-raises-100m-to-bring-european-healthcare-into-the-ai-era-led-by-the-scaleup-europe-fund-managed-by-eqt",
-      "date_found": "2026-09-16",
-      "type": "funding_alert",
-      "priority": "EXCLUDED",
-      "notes": "Excluded — Europe-focused product/customer base (Sweden HQ, NHS + European health systems, no stated US expansion), fails geography preference (product/role should be US-focused), same treatment as iPremom"
-    },
-    {
-      "company": "UrgentIQ",
-      "announcement": "Series A $15M (Five Elms Capital; $24.5M total) — AI-native EMR/clinical operating platform for urgent care centers, expanding into native billing/RCM; no MD on founding team",
-      "url": "https://www.prnewswire.com/news-releases/urgentiq-announces-strategic-growth-investment-from-five-elms-capital-302876441.html",
-      "date_found": "2026-09-16",
-      "type": "funding_alert",
-      "priority": "EXCLUDED",
-      "notes": "Excluded — same raise reviewed 2026-09-12 (deduped there without logging); AI-native EMR product hits pure-EHR-vendor exclusion, expanding into RCM/billing hits that exclusion too; logging now to stop resurfacing"
-    },
-    {
       "company": "Ayble Health",
       "announcement": "Series A $16M oversubscribed (Neon led; Unum Ventures, Upfront Ventures, M13, Cleveland Clinic Ventures, DigiTx, Accomplice; ~$27M total) — AI-powered virtual multidisciplinary clinic for chronic digestive/autoimmune conditions (IBD, IBS); clinical leadership includes Dr. Trent Haywood and Dr. Miguel Regueiro (Cleveland Clinic Digestive Disease Institute) but non-clinician Founder/CEO Sam Jactel",
       "url": "https://www.prnewswire.com/news-releases/ayble-health-raises-16m-series-a-to-expand-the-nations-most-clinically-validated-virtual-digestive-health-clinic-302880020.html",
@@ -559,6 +532,62 @@
       "date_found": "2026-12-15",
       "type": "job_listing",
       "notes": "Not surfaced — outside 7-day window; logged to avoid re-evaluation"
+    },
+    {
+      "company": "Ro",
+      "title": "Director of Clinical Product Strategy (MD/DO) — remote/NYC, $231.2K-$280.5K + equity, posted 2026-12-08; scored 7",
+      "url": "https://jobs.lever.co/ro/f9e7408a-b5c7-4afd-8fbd-30d8056df6c3",
+      "date_found": "2026-12-18",
+      "type": "job"
+    },
+    {
+      "company": "Diverge Health",
+      "title": "Chief Medical Officer — remote, $320K-$360K; excluded (supervises medical directors/NPs)",
+      "url": "https://standout.work/jobs/chief-medical-officer-at-diverge-health",
+      "date_found": "2026-12-18",
+      "type": "job"
+    },
+    {
+      "company": "Sword Health",
+      "title": "Head of Clinical Development, Pulse — posted 2026-09-04, $109K-$171K; excluded (below floor)",
+      "url": "https://jobs.generalcatalyst.com/companies/sword-health/jobs/92243347-head-of-clinical-development-pulse",
+      "date_found": "2026-12-18",
+      "type": "job"
+    },
+    {
+      "company": "Ellipsis Health",
+      "title": "Series B $70M (CVS Health Ventures + Salesforce co-led) — AI care manager Sage; CCO Daniel Bensimhon MD; MEDIUM",
+      "url": "https://www.mobihealthnews.com/news/ellipsis-health-raises-70m-expand-ai-care-manager",
+      "date_found": "2026-12-18",
+      "type": "funding_alert"
+    },
+    {
+      "company": "SuperDial",
+      "title": "Series B $38.5M (N47) — RCM AI insurance calls; skipped, off-mission",
+      "url": "https://finance.yahoo.com/healthcare/articles/superdial-raises-38-5m-scale-140000427.html",
+      "date_found": "2026-12-18",
+      "type": "funding_alert"
+    },
+    {
+      "company": "Elucid",
+      "title": "Series D upsized +$25M to $80M — AI coronary CT plaque analysis; skipped, imaging",
+      "url": "https://presspool.ai/ai-startup-funding/week-of-2026-12-14",
+      "date_found": "2026-12-18",
+      "type": "funding_alert"
+    },
+    {
+      "company": "Terray Therapeutics",
+      "title": "Series C $157M — AI drug discovery; excluded (pharma)",
+      "url": "https://presspool.ai/ai-startup-funding/week-of-2026-12-14",
+      "date_found": "2026-12-18",
+      "type": "funding_alert"
+    },
+    {
+      "company": "Bean",
+      "title": "Seed $15M — virtual pediatric obesity clinic; skipped, not AI/unverified",
+      "url": "https://mobihealthnews.com/news/bean-raises-15m-seed-funding-pediatric-obesity-care",
+      "date_found": "2026-12-18",
+      "type": "funding_alert"
     }
   ]
 }
