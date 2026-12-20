@@ -1,22 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "Ayble Health",
-      "announcement": "Series A $16M oversubscribed (Neon led; Unum Ventures, Upfront Ventures, M13, Cleveland Clinic Ventures, DigiTx, Accomplice; ~$27M total) — AI-powered virtual multidisciplinary clinic for chronic digestive/autoimmune conditions (IBD, IBS); clinical leadership includes Dr. Trent Haywood and Dr. Miguel Regueiro (Cleveland Clinic Digestive Disease Institute) but non-clinician Founder/CEO Sam Jactel",
-      "url": "https://www.prnewswire.com/news-releases/ayble-health-raises-16m-series-a-to-expand-the-nations-most-clinically-validated-virtual-digestive-health-clinic-302880020.html",
-      "date_found": "2026-09-20",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
-      "company": "Tempus AI",
-      "announcement": "Senior Vice President, Medical Affairs — NY, $365K-$475K, MD + 10 yrs clinical practice required",
-      "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Senior-Vice-President--Medical-Affairs_JR202600673",
-      "date_found": "2026-09-20",
-      "type": "job_listing",
-      "notes": "Excluded — requires oncology/molecular-diagnostics specialty specifically (not an EM-favorable domain), and role leans toward pharma-style KOL/medical-communications/clinical-research work rather than product or care strategy"
-    },
-    {
       "company": "Hippocratic AI",
       "announcement": "Clinical Customer Success Executive (MD/DO required) — remote/multi-region (Columbus, Orlando, Chicago + others), reports to CMO, min 50% travel to client sites, salary not listed",
       "url": "https://jobs.generalcatalyst.com/companies/hippocractic-ai/jobs/43502381-clinical-customer-success-executive-md-do-required",
@@ -588,6 +572,62 @@
       "url": "https://mobihealthnews.com/news/bean-raises-15m-seed-funding-pediatric-obesity-care",
       "date_found": "2026-12-18",
       "type": "funding_alert"
+    },
+    {
+      "company": "Aledade",
+      "title": "Director, Clinical AI — remote, $157K-$213K, MD/DO preferred, primary care CDS/agentic AI, 10-25% travel",
+      "url": "https://jobs.lever.co/aledade/69b1e45c-901e-4971-9430-91a6a12c45df",
+      "date_found": "2026-12-20",
+      "type": "job_listing",
+      "score": 5
+    },
+    {
+      "company": "Heidi",
+      "title": "Regional Chief Medical Officer — AI Care Leader; excluded (Europe-focused)",
+      "url": "https://talents.vaia.com/companies/heidi/regional-chief-medical-officer-ai-care-leader-113335723/",
+      "date_found": "2026-12-20",
+      "type": "job_listing",
+      "excluded": true
+    },
+    {
+      "company": "Hello Heart",
+      "title": "Vice President, Medical Affairs — posted Nov 3, cardiology board cert required; excluded",
+      "url": "https://seedtable.com/jobs/261874",
+      "date_found": "2026-12-20",
+      "type": "job_listing",
+      "excluded": true
+    },
+    {
+      "company": "Nyra Medical",
+      "announcement": "Series B $77M (Norwest, Arboretum) — mitral valve device; skipped, not AI",
+      "url": "https://www.fiercebiotech.com/medtech/nyra-medical-closes-77m-series-b-round-heart-valve-device",
+      "date_found": "2026-12-20",
+      "type": "funding_alert",
+      "priority": "SKIP"
+    },
+    {
+      "company": "Delightful AI",
+      "announcement": "Seed $12.5M — simulated labs/clinics AI training data; skipped, research infra",
+      "url": "https://dealroom.co/news/181156-delightful-ai-lands-12-5m-seed-to-build-simulated-labs-and-clinics/",
+      "date_found": "2026-12-20",
+      "type": "funding_alert",
+      "priority": "SKIP"
+    },
+    {
+      "company": "sugar.fit",
+      "announcement": "Series B $17M (Bertelsmann India) — India diabetes care; skipped, non-US",
+      "url": "https://udyaibase.com/stories/sugar-fit-ai-diabetes-care",
+      "date_found": "2026-12-20",
+      "type": "funding_alert",
+      "priority": "SKIP"
+    },
+    {
+      "company": "Polyphron",
+      "announcement": "Series A $82M (Oak HC/FT) — AI tissue models; skipped, biotech-adjacent",
+      "url": "https://presspool.ai/ai-startup-funding/week-of-2026-12-14",
+      "date_found": "2026-12-20",
+      "type": "funding_alert",
+      "priority": "SKIP"
     }
   ]
 }
