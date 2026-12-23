@@ -1,30 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "Hippocratic AI",
-      "announcement": "Clinical Customer Success Executive (MD/DO required) — remote/multi-region (Columbus, Orlando, Chicago + others), reports to CMO, min 50% travel to client sites, salary not listed",
-      "url": "https://jobs.generalcatalyst.com/companies/hippocractic-ai/jobs/43502381-clinical-customer-success-executive-md-do-required",
-      "date_found": "2026-09-22",
-      "type": "job_listing",
-      "score": 5
-    },
-    {
-      "company": "Heidi Health",
-      "announcement": "$340M ($100M Series C equity led by Blackbird + $240M nondilutive from General Catalyst Customer Value Fund; $900M valuation) — AI \"Care Partner\" clinical-workflow platform (started as AI scribe, expanding into in-workflow AI agents for health systems); CEO/co-founder Dr. Thomas Kelly (MD) already in clinical leadership; Melbourne-founded/HQ'd but actively expanding into US health systems (Beth Israel Lahey Health, MaineGeneral)",
-      "url": "https://siliconangle.com/2026/09/22/heidi-health-nabs-340m-to-deepen-adoption-of-ai-agents-within-health-systems-globally/",
-      "date_found": "2026-09-22",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
-      "company": "Teal Health",
-      "announcement": "Series A $22M (.406 Ventures led; Emerson Collective, Forerunner, Serena Ventures, MPower Partners; $45M total) — FDA-authorized at-home HPV/cervical-cancer self-collection device (\"Teal Wand\") + telehealth results/follow-up care coordination, ahead of 2027 insurance mandate; co-founder Dr. Avnesh Thakor (MD/PhD, Stanford interventional radiologist) already on founding team but not an embedded clinical exec; CEO Kara Egan is non-clinical",
-      "url": "https://www.prnewswire.com/news-releases/teal-health-raises-22-million-series-a-to-expand-access-to-the-most-accurate-fda-authorized-at-home-hpv-cervical-cancer-screening-302885728.html",
-      "date_found": "2026-09-23",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
       "company": "UltraSight",
       "announcement": "Series B2 $24M (Alive HealthTech Growth Fund led; Deep Insight, Star51 Capital, Connecticut Innovations, eHealth Ventures + existing Mayo Clinic Ventures, NYU, Iron Nation; ~$42M total) — AI-guided point-of-care cardiac ultrasound platform (\"Echosystem\") enabling non-cardiologist/non-sonographer clinicians (incl. EM physicians) to acquire diagnostic-quality focused echocardiograms under physician oversight, expanding into ICU/circulatory-support workflows; CMO Dr. Achi Ludomirsky (pediatric cardiologist) and VP Medical Dr. Danny Spiegelstein already in clinical leadership, CEO Davidi Vortman non-clinical",
       "url": "https://hitconsultant.net/2026/09/23/ultrasight-secures-24m-series-b2-ai-cardiac-ultrasound-echosystem-jama-cardiology/",
@@ -626,6 +602,66 @@
       "announcement": "Series A $82M (Oak HC/FT) — AI tissue models; skipped, biotech-adjacent",
       "url": "https://presspool.ai/ai-startup-funding/week-of-2026-12-14",
       "date_found": "2026-12-20",
+      "type": "funding_alert",
+      "priority": "SKIP"
+    },
+    {
+      "company": "Pearl Health",
+      "title": "Chief Medical Officer — remote, $375K-$450K + bonus/equity, MD/DO + Medicare VBC experience required; posted 2026-12-18",
+      "url": "https://jobs.ashbyhq.com/pearlhealth/abfe0a53-e157-4ff0-905b-7b5f5398715f",
+      "date_found": "2026-12-23",
+      "type": "job_listing",
+      "score": 5
+    },
+    {
+      "company": "Pearl Health",
+      "title": "Regional Medical Director — remote, $275K-$325K, MD/DO + VBC experience required; posted 2026-12-17",
+      "url": "https://jobs.ashbyhq.com/pearlhealth/64142cb7-c71c-488d-8f63-878d672bd781",
+      "date_found": "2026-12-23",
+      "type": "job_listing",
+      "score": 4
+    },
+    {
+      "company": "Counsel Health",
+      "title": "Medical Director, Women's Health — excluded (patient care, menopause certification required)",
+      "url": "https://jobs.ashbyhq.com/counsel/69fd8440-cb85-4baf-804a-c4948063ac28",
+      "date_found": "2026-12-23",
+      "type": "job_listing"
+    },
+    {
+      "company": "Talkiatry",
+      "title": "Clinical AI Lead — excluded (requires doctoral-level mental health clinician)",
+      "url": "https://jobs.ashbyhq.com/talkiatry/72a1a9f0-8748-41b4-a921-ccd553c0e49e",
+      "date_found": "2026-12-23",
+      "type": "job_listing"
+    },
+    {
+      "company": "Regard",
+      "title": "Executive Director - Ambulatory — excluded (no MD requirement, $150K-$170K base)",
+      "url": "https://jobs.ashbyhq.com/regard/c7c6170a-6ed2-41b2-8c13-ea4f55b709d2",
+      "date_found": "2026-12-23",
+      "type": "job_listing"
+    },
+    {
+      "company": "QC Healthcare",
+      "title": "Chief Medical Officer, Digital Health & Growth — excluded (listed 2026-12-04, oversees physician teams)",
+      "url": "https://www.learn4good.com/jobs/online_remote/doctor_of_medicine/5694686181/e/",
+      "date_found": "2026-12-23",
+      "type": "job_listing"
+    },
+    {
+      "company": "Elephas Biosciences",
+      "announcement": "$40M — tumor profiling for immunotherapy; skipped, oncology/biotech-adjacent",
+      "url": "https://parsers.substack.com/p/weekly-funding-rounds-statistics-259",
+      "date_found": "2026-12-23",
+      "type": "funding_alert",
+      "priority": "SKIP"
+    },
+    {
+      "company": "Meru Health",
+      "announcement": "Up to $15M growth capital (Catalio), Dec 9 — skipped, outside window/mental health",
+      "url": "https://meddeviceguide.com/press-releases/meru-health-secures-up-to-15-million-in-growth-capital-from-catalio-capital-management-to-scale-measurement-based-care-for-complex-mental-health-conditions-20261209sf14403",
+      "date_found": "2026-12-23",
       "type": "funding_alert",
       "priority": "SKIP"
     }
