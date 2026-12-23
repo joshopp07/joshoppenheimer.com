@@ -1,79 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Josh Oppenheimer, MD, MBA</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="I’d like to hear from clinicians, researchers, engineers, and policy teams working on how AI affects decisions about health.">
+  <title>Contact | Josh Oppenheimer</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav class="nav">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Josh Oppenheimer</a>
-            <div class="nav-links">
-                <a href="index.html" class="nav-link">About</a>
-                <a href="services.html" class="nav-link">Services</a>
-                <a href="contact.html" class="nav-link active">Contact</a>
-            </div>
-        </div>
-    </nav>
-
-    <main>
-        <section class="contact-section">
-            <div class="contact-container">
-                <div class="contact-content">
-                    <div class="contact-label">Get in Touch</div>
-                    <h1 class="contact-title">Let's talk about<br><em>what you're building</em></h1>
-                    <p class="contact-text">I'm always interested in hearing from founders working on meaningful problems in health AI. Whether you're at the idea stage or scaling your product, I'd love to learn more about your work.</p>
-                    
-                    <form action="https://formspree.io/f/xdazyylk" method="POST" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required placeholder="Your name">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required placeholder="you@company.com">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="company">Company <span class="optional">(optional)</span></label>
-                            <input type="text" id="company" name="company" placeholder="Your company name">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">How can I help?</label>
-                            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your company, what stage you're at, and what you're hoping to accomplish."></textarea>
-                        </div>
-                        
-                        <button type="submit" class="form-submit">Send message</button>
-                    </form>
-                    
-                    <div class="contact-alt">
-                        <p>Prefer email? Reach me at <a href="mailto:josh@joshoppenheimer.com">josh@joshoppenheimer.com</a></p>
-                    </div>
-                </div>
-
-                <div class="contact-visual">
-                    <div class="contact-visual-inner">
-                        <div class="visual-circle"></div>
-                        <div class="visual-circle"></div>
-                        <div class="visual-circle"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-container">
-            <span>© 2025 Josh Oppenheimer</span>
-            <a href="https://www.linkedin.com/in/joshua-s-oppenheimer" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-    </footer>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg class="pulse" viewBox="0 0 64 40" aria-hidden="true"><path d="M1 23h8q3-7 7 0h7l3 4 4-23 5 32 4-13h7q5-12 10 0h7"/></svg><span>Josh Oppenheimer<span class="credentials">, MD, MBA</span></span></a>
+    <nav aria-label="Main"><a href="index.html">About</a>
+<a href="services.html">Selected work</a>
+<a href="contact.html" aria-current="page">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap reach">
+    <div>
+      <h1>Contact</h1>
+      <p>I’d like to hear from clinicians, researchers, engineers, and policy teams working on how AI affects decisions about health.</p>
+<p>I’m also available to advise health AI companies on clinical safety and adoption.</p>
+      <p>Email me at <a class="under" href="mailto:josh@joshoppenheimer.com">josh@joshoppenheimer.com</a></p>
+    </div>
+    <form method="post" action="https://formspree.io/f/xdazyylk" aria-label="Contact Josh">
+      <label>Name<input type="text" autocomplete="name" name="name" required></label>
+      <label>Email<input type="email" autocomplete="email" name="email" required></label>
+      <label>Organization (optional)<input type="text" autocomplete="organization" name="company"></label>
+      <label>Message<textarea rows="5" name="message" required></textarea></label>
+      <button class="button" type="submit">Send message<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+    </form>
+  </div>
+</main>
+<footer>
+  <div class="wrap bar">
+    <small>© 2026 Josh Oppenheimer</small>
+    <div class="social"><a href="contact.html">Contact</a><a class="out" href="https://www.linkedin.com/in/joshua-s-oppenheimer">LinkedIn<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+  </div>
+</footer>
 </body>
 </html>
