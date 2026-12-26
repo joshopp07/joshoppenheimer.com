@@ -1,30 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "UltraSight",
-      "announcement": "Series B2 $24M (Alive HealthTech Growth Fund led; Deep Insight, Star51 Capital, Connecticut Innovations, eHealth Ventures + existing Mayo Clinic Ventures, NYU, Iron Nation; ~$42M total) — AI-guided point-of-care cardiac ultrasound platform (\"Echosystem\") enabling non-cardiologist/non-sonographer clinicians (incl. EM physicians) to acquire diagnostic-quality focused echocardiograms under physician oversight, expanding into ICU/circulatory-support workflows; CMO Dr. Achi Ludomirsky (pediatric cardiologist) and VP Medical Dr. Danny Spiegelstein already in clinical leadership, CEO Davidi Vortman non-clinical",
-      "url": "https://hitconsultant.net/2026/09/23/ultrasight-secures-24m-series-b2-ai-cardiac-ultrasound-echosystem-jama-cardiology/",
-      "date_found": "2026-09-24",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
-      "company": "Abridge",
-      "announcement": "Senior Director, Clinical Success — leads team of Clinical Success Directors (MD/DO/PA/NP) driving clinician adoption of ambient clinical-documentation AI at enterprise health systems; Chicago or US-remote, $159,800-$230,300",
-      "url": "https://jobs.ashbyhq.com/abridge/2d3f8e61-52bd-42e6-a3a7-8b0ff4986e94",
-      "date_found": "2026-09-24",
-      "type": "job_listing",
-      "score": 6
-    },
-    {
-      "company": "Precision Neuroscience",
-      "announcement": "Series D $250M oversubscribed (Pershing Square Inc. + Ackman Oxman Institute + undisclosed life-sciences fund co-led; ~$430M total, ~$1B+ valuation) — brain-computer interface (\"Layer 7 Cortical Interface\", non-penetrating cortical electrode array) for paralysis/brain-injury patients, 100+ patient procedures, advancing FDA review; co-founder/CSO Dr. Benjamin Rapoport (MD/PhD, practicing neurosurgeon, Icahn Mount Sinai) and Chief AI and Data Officer Dr. Craig Mermel (MD/PhD) already in leadership, CEO Michael Mager non-clinical",
-      "url": "https://www.globenewswire.com/news-release/2026/09/24/3368254/0/en/precision-neuroscience-closes-oversubscribed-250m-series-d-led-by-pershing-square-inc-the-ackman-oxman-institute-and-a-leading-life-sciences-investment-fund.html",
-      "date_found": "2026-09-25",
-      "type": "funding_alert",
-      "priority": "MEDIUM"
-    },
-    {
       "company": "Basalt Health",
       "announcement": "Series A $20M (New Enterprise Associates led; Frist Cressey Ventures, 25m Health participating) — post-acute care transition/admissions automation, parses hospital-to-post-acute referrals and auto-generates clinical summaries; Lifepoint Health + ScionHealth partners, 111 markets; no MD/DO on founding team (CEO Ben Hackett, ex-Accolade product)",
       "url": "https://www.businesswire.com/news/home/20260924615578/en/Basalt-Health-Raises-%2420M-Series-A-Led-by-NEA-to-Speed-Post-Acute-Admissions",
@@ -664,6 +640,70 @@
       "date_found": "2026-12-23",
       "type": "funding_alert",
       "priority": "SKIP"
+    },
+    {
+      "company": "Thrive Health Tech",
+      "announcement": "$31.5M equity (Form D, Dec 22 2026; round/lead undisclosed) — Thrive Mobile wireless + healthcare access app for underserved patients; no MD on exec team found, Bill Frist MD on board; CEO John Anderson",
+      "url": "https://www.formds.com/issuers/thrive-health-tech-inc",
+      "date_found": "2026-12-26",
+      "type": "funding_alert",
+      "priority": "MEDIUM"
+    },
+    {
+      "company": "Ceribell",
+      "announcement": "Head of Medical Affairs — $310K-$395K; excluded (30-40% travel under $400K base, posted 2026-11-10); near miss",
+      "url": "https://job-boards.greenhouse.io/ceribell/jobs/6253722004",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "Counsel Health",
+      "announcement": "Clinical AI Lead — remote, $250K; excluded (~70% direct patient care)",
+      "url": "https://jobs.ashbyhq.com/counsel/9ed6c2a7-fbd1-40d0-acfa-59e01d6c5bb4",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "StratifAI",
+      "announcement": "Fractional Chief Medical Officer — excluded (oncology/pathology required; closed)",
+      "url": "https://www.fractionaljobs.io/jobs/chief-medical-officer-at-stratifai",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "Pelago",
+      "announcement": "Fractional Medical Director — excluded (addiction medicine/psychiatry; closed)",
+      "url": "https://www.fractionaljobs.io/jobs/medical-director-at-pelago-41285",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "PayerWatch",
+      "announcement": "Fractional Medical Director — excluded (denials/appeals; closed)",
+      "url": "https://www.fractionaljobs.io/jobs/medical-director-at-payerwatch",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "Solace",
+      "announcement": "Head of Strategic Partnerships — excluded (no clinical background requirement)",
+      "url": "https://jobs.ashbyhq.com/Solace/086be1ec-2b7b-46c9-84d0-a368d6f5a600",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "Aledade",
+      "announcement": "VP, Product (AI Go-to-Market) — excluded (sales/marketing product, no clinical requirement)",
+      "url": "https://jobs.lever.co/aledade/4ae05a84-b123-4bb9-bb90-88f43ed6dc9e",
+      "date_found": "2026-12-26",
+      "type": "job_listing"
+    },
+    {
+      "company": "Archimedes Vascular",
+      "announcement": "Series B $16M (Star51 Capital) — hypertension implant; skipped, not AI",
+      "url": "https://healthtechrounds.substack.com/p/healthtech-rounds-11-runyoung-tech",
+      "date_found": "2026-12-26",
+      "type": "funding_alert"
     }
   ]
 }
