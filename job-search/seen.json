@@ -1,15 +1,6 @@
 {
   "seen_listings": [
     {
-      "company": "Basalt Health",
-      "announcement": "Series A $20M (New Enterprise Associates led; Frist Cressey Ventures, 25m Health participating) — post-acute care transition/admissions automation, parses hospital-to-post-acute referrals and auto-generates clinical summaries; Lifepoint Health + ScionHealth partners, 111 markets; no MD/DO on founding team (CEO Ben Hackett, ex-Accolade product)",
-      "url": "https://www.businesswire.com/news/home/20260924615578/en/Basalt-Health-Raises-%2420M-Series-A-Led-by-NEA-to-Speed-Post-Acute-Admissions",
-      "date_found": "2026-09-28",
-      "type": "funding_alert",
-      "priority": "MEDIUM",
-      "notes": "Downgraded from mechanical HIGH (Series A, no MD) — referral/admissions workflow automation rather than direct clinical decision-making, same treatment as Forus/Hike Medical"
-    },
-    {
       "company": "Tiny Health",
       "announcement": "Series B $33M (B Capital; $46M total) — AI microbiome testing; CMO Dr. Elisa Song",
       "url": "https://www.mobihealthnews.com/news/tiny-health-raises-33m-expand-microbiome-testing",
@@ -703,6 +694,48 @@
       "announcement": "Series B $16M (Star51 Capital) — hypertension implant; skipped, not AI",
       "url": "https://healthtechrounds.substack.com/p/healthtech-rounds-11-runyoung-tech",
       "date_found": "2026-12-26",
+      "type": "funding_alert"
+    },
+    {
+      "company": "Aledade",
+      "title": "Principal Technical Product Manager, Clinical Decision Support — remote, $195K-$240K, 10+ yrs PM required, clinical training preferred; posted 2026-12-24; scored 5",
+      "url": "https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4",
+      "date_found": "2026-12-29",
+      "type": "job_listing"
+    },
+    {
+      "company": "Lemonaid Health",
+      "title": "Chief Medical Officer — remote, $250K + 25% bonus, MD/DO + 30-state licensure required; posted 2026-12-27; scored 4",
+      "url": "https://himalayas.app/companies/lemonaid-health/jobs/chief-medical-officer",
+      "date_found": "2026-12-29",
+      "type": "job_listing"
+    },
+    {
+      "company": "Nourish",
+      "title": "Product Lead, Clinical Intelligence — excluded (NYC in person, no clinical requirement)",
+      "url": "https://job-boards.greenhouse.io/usenourish/jobs/5517656008",
+      "date_found": "2026-12-29",
+      "type": "job_listing"
+    },
+    {
+      "company": "Talkiatry",
+      "title": "Director of Clinical Development and Education, Psychiatrist — excluded (psychiatrist role)",
+      "url": "https://jobs.ashbyhq.com/talkiatry/740a063b-714f-4638-8284-d5946a3f2e4f",
+      "date_found": "2026-12-29",
+      "type": "job_listing"
+    },
+    {
+      "company": "Abridge",
+      "title": "Principal Life Sciences Partnerships (Commercial) — excluded (SF office, pharma-facing)",
+      "url": "https://jobs.ashbyhq.com/Abridge/97fcbdec-1089-411d-8a0e-8c6d65437a7e",
+      "date_found": "2026-12-29",
+      "type": "job_listing"
+    },
+    {
+      "company": "Innovaccer",
+      "announcement": "$150M (Mubadala, Danaher Ventures; ~$2.8B valuation), reported 2026-12-14 — skipped, outside window",
+      "url": "https://bharat.digital/originals/innovaccer-150-million-series-f-mubadala-danaher-healthcare-ai-saas-noida-dec-2026/",
+      "date_found": "2026-12-29",
       "type": "funding_alert"
     }
   ]
